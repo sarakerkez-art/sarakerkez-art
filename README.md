@@ -1,5 +1,17 @@
-## Hi there 👋
+Hi there, I'm Sara 👋
 
+I'm building Bura, a personal air quality assistant for families in Bosnia & Herzegovina.
+
+🌬️ What I'm working on:
+- Turning air quality data into daily guidance
+- AI + public environmental data
+- Citizen-focused climate tools
+
+🚀 Live project:
+https://burabih.org
+
+📫 Contact:
+contact@burabih.org
 <!--
 **sarakerkez-art/sarakerkez-art** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
